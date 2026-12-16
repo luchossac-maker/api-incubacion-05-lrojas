@@ -1,5 +1,5 @@
 TEMP_MIN = 37.2
-TEMP_MAX = 37.9
+TEMP_MAX = 40.0
 
 
 def fuera_de_rango(temp: float) -> bool:
