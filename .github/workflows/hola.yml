@@ -1,0 +1,15 @@
+name: Hola Actions
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Saludar
+        run: echo "Hola, soy un workflow. Me inicio ${{ github.event_name }} de ${{ github.actor }}"
+      - name: Ver la maquina donde corro
+        run: |
+          uname -a
+          docker --version
